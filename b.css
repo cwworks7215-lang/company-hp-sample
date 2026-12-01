@@ -96,3 +96,12 @@ footer{background:#111;color:#bbb;text-align:center;font-size:12px;padding:26px 
  .company th,.company td{display:block;width:100%;padding:10px 14px}
  .form .box{padding:20px 16px}.form .r{grid-template-columns:1fr;gap:6px}.send{width:100%;padding:16px 0}
 }
+/* スマホ用の常時表示ボタン */
+.sp-fix{display:none}
+@media(max-width:767px){
+ .sp-fix{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;box-shadow:0 -2px 10px rgba(0,0,0,.15)}
+ .sp-fix a{flex:1;display:grid;place-items:center;height:60px;color:#fff;font-weight:700;font-size:14px;text-decoration:none;line-height:1.2;text-align:center}
+ .sp-fix .t{background:#1ac6e2}.sp-fix .f{background:#e8792b}.sp-fix .l{background:#06c755}
+ .sp-fix small{display:block;font-size:10px;font-weight:500}
+ body{padding-bottom:60px}
+}
