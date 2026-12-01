@@ -1,0 +1,20 @@
+/* 動き: スプリットテキスト/スクロールで下から表示/カウントアップ/マーキー */
+.split .ch{display:inline-block;opacity:0;transform:translateY(.8em);animation:chUp .6s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes chUp{to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.on{opacity:1;transform:none}
+.hero-zoom{animation:heroZoom 12s ease-out forwards}
+@keyframes heroZoom{from{background-size:112%}to{background-size:100%}}
+.stats{display:flex;justify-content:center;gap:40px;margin-top:34px;flex-wrap:wrap}
+.stats div{min-width:150px}.stats b{display:block;font-size:44px;line-height:1.1;color:#b75300;font-variant-numeric:tabular-nums}
+.stats small{font-size:13px;color:#666}.stats .nt{width:100%;font-size:11px;color:#999;margin-top:-20px}
+.mq{overflow:hidden;padding:18px 0;background:#241a08}
+.mq ul{display:flex;gap:40px;width:max-content;list-style:none;animation:mq 30s linear infinite}
+.mq li{color:#d4ab3c;font-size:18px;letter-spacing:.15em;white-space:nowrap}
+.mq.lt{background:#ddc0a0}.mq.lt li{color:#241a08}
+.mq:hover ul{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+a.b,.ctab a,.hbtn a{transition:transform .2s,box-shadow .2s}
+a.b:hover,.ctab a:hover,.hbtn a:hover{transform:translateY(-3px);box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.grid4 a img,.cards3 img{transition:transform .5s}.grid4 a:hover img,.cards3 figure:hover img{transform:scale(1.06)}
+@media(prefers-reduced-motion:reduce){.split .ch,.rv,.mq ul,.hero-zoom{animation:none!important;opacity:1!important;transform:none!important;transition:none!important}}
