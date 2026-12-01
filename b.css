@@ -1,0 +1,98 @@
+/* B案: ベストライフ型(ゴシック・木目ベージュの帯+黒リボン・金茶の悩みカード・白い理由カード・電話/LINEの2ボタン) */
+:root{--gold:#b0914a;--beige:#ddc0a0;--cream:#f9f5e8;--gray:#f1f1f1;--teal:#1ac6e2;--line:#06c755;--txt:#111}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Zen Kaku Gothic New','Hiragino Sans',sans-serif;color:var(--txt);line-height:1.8;font-size:15px}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+.w{width:1000px;max-width:92%;margin:0 auto}
+.hd{position:sticky;top:0;z-index:9;background:#fff;border-bottom:3px solid var(--beige)}
+.hd .in{display:flex;align-items:center;justify-content:space-between;height:66px;padding:0 24px}
+.logo{display:flex;align-items:baseline;gap:10px;font-weight:900}
+.logo small{font-size:13px;letter-spacing:.1em}
+.logo b{font-family:Georgia,serif;font-size:30px;letter-spacing:.02em}
+.hbtn{display:flex;gap:10px}
+.hbtn a{font-size:13px;color:#fff;padding:8px 22px;border-radius:4px;font-weight:700}
+.hbtn .g{background:#27b24a}.hbtn .o{background:#f08a1c}
+.hero{background:linear-gradient(110deg,#fff 0,#fff 55%,#f6f1ea 100%);position:relative;overflow:hidden;border-bottom:4px solid var(--beige)}
+.hero .w{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;min-height:520px;gap:30px}
+.hero h1{font-size:36px;line-height:1.55;font-weight:900}
+.hero .s{font-size:14px;margin:12px 0 22px}
+.pts{display:flex;gap:26px}
+.pts div{color:#9b8550}
+.pts small{display:block;font-size:14px;font-family:Georgia,serif;border-bottom:1px solid #c9b88c}
+.pts b{font-size:24px;font-weight:500;line-height:1.3;display:block;white-space:nowrap}
+.pts b i{font-style:normal;font-size:34px;font-family:'Yuji Syuku',serif;color:#c79b8a}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:200px 200px;gap:12px}
+.collage img{width:100%;height:100%;object-fit:cover}
+.collage img:first-child{grid-row:span 2}
+.crumb{font-size:12px;padding:8px 0;text-decoration:underline}
+.intro{text-align:center;padding:30px 0 40px}
+.intro h2{font-size:19px;line-height:1.6}
+.intro p{text-align:left;font-size:13px;margin-top:18px;color:#444}
+.intro p b{color:#000}
+.ctab{background:var(--gray);padding:34px 0}
+.ctab .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;width:900px;max-width:92%;margin:0 auto}
+.ctab a{background:#fff;border:3px solid var(--teal);border-radius:8px;display:flex;align-items:center;gap:18px;padding:18px 26px;font-weight:700;font-size:15px;line-height:1.4;position:relative}
+.ctab a.ln{border-color:var(--line)}
+.ctab a i{font-style:normal;width:44px;height:44px;border-radius:8px;display:grid;place-items:center;color:#fff;background:var(--teal);font-size:20px;flex:none}
+.ctab a.ln i{background:var(--line);font-size:12px}
+.ctab a small{display:block;font-size:11px;font-weight:500}
+.ctab a:after{content:"›";position:absolute;right:16px;font-size:24px;color:var(--line)}
+.wood{background:var(--beige) repeating-linear-gradient(90deg,rgba(255,255,255,.08) 0 2px,transparent 2px 9px,rgba(120,80,40,.06) 9px 11px,transparent 11px 23px);text-align:center;padding:36px 0 20px}
+.wood h2{font-family:'Jost','Futura',sans-serif;font-weight:400;font-size:52px;letter-spacing:.04em;line-height:1.1}
+.ribbon{background:#111;color:#fff;font-weight:700;font-size:15px;padding:3px 0;margin:10px auto 0;width:1000px;max-width:92%}
+.wood.logoband h2{font-family:Georgia,serif;font-size:30px}
+.wood.logoband p{font-size:20px;font-weight:700;margin-top:4px}
+.voice{background:var(--gray);padding:50px 0 60px}
+.voice .q{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.voice .q b{font-family:Georgia,serif;font-size:70px;line-height:1}
+.voice .q h3{font-size:30px;line-height:1.3;font-weight:900}
+.voice .q h3 small{display:block;font-size:18px}
+.vc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.vc div{background:#fff;border-radius:22px;overflow:hidden;text-align:center}
+.vc .lb{display:inline-block;background:var(--gold);color:#fff;font-family:'Jost',sans-serif;font-size:22px;padding:0 22px;border-radius:0 0 10px 10px;margin-top:10px}
+.vc p{font-size:18px;font-weight:700;padding:10px 12px 14px;line-height:1.5}
+.vc .a{background:var(--gold);color:#fff;font-size:19px;font-weight:900;padding:18px 12px 20px;line-height:1.45}
+.points{background:var(--gray);padding:40px 0 50px}
+.pt{background:#fff;border-radius:8px;padding:26px 30px;margin-bottom:24px;display:grid;grid-template-columns:200px 1fr 220px;gap:20px;align-items:center}
+.pt .n{font-family:'Jost',sans-serif;color:var(--gold);font-size:22px;display:flex;align-items:center;gap:10px}
+.pt .n:before{content:"✓";width:30px;height:30px;border-radius:50%;background:var(--gold);color:#fff;display:grid;place-items:center;font-size:16px}
+.pt h4{font-size:18px;font-weight:900;border-bottom:1px solid #000;padding-bottom:4px;margin-bottom:6px}
+.pt p{font-size:13px;color:#333}
+.pt img{height:130px;width:100%;object-fit:cover;border-radius:6px}
+.perf{padding:50px 0}
+.perf .row{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.perf img{height:220px;width:100%;object-fit:cover;background:#eee}
+.perf .tg{display:inline-block;background:var(--gold);color:#fff;font-size:11px;padding:0 8px;margin:10px 0 4px}
+.perf p{font-size:13px;text-align:center}
+.perf strong{display:block;text-align:center;font-size:16px;margin-top:6px}
+.perf .nt{font-size:11px;margin-top:30px;color:#444}
+.company{padding:50px 0 60px;background:var(--cream)}
+.company table{width:100%;max-width:860px;margin:0 auto;border-collapse:collapse;background:#fff;font-size:15px}
+.company th{width:190px;text-align:left;padding:16px 20px;border-bottom:1px solid #e5dcc8;background:#f3ead6}
+.company td{padding:16px 20px;border-bottom:1px solid #eee}
+footer{background:#111;color:#bbb;text-align:center;font-size:12px;padding:26px 0}
+.pagettl{text-align:center}
+.form{padding:44px 0 70px;background:var(--gray)}
+.form .box{background:#fff;border-radius:8px;max-width:860px;margin:0 auto;padding:36px 40px}
+.form .lead{text-align:center;margin-bottom:24px;font-weight:700}
+.form .r{display:grid;grid-template-columns:220px 1fr;gap:14px;align-items:start;padding:16px 0;border-bottom:1px dashed #ddd}
+.form dt{font-weight:700;padding-top:8px}
+.form dt em{font-style:normal;background:#f08a1c;color:#fff;font-size:11px;padding:1px 7px;border-radius:3px;margin-left:8px}
+.form input[type=text],.form input[type=email],.form input[type=tel],.form select,.form textarea{width:100%;border:1px solid #ccc;border-radius:4px;padding:10px;font-size:15px;font-family:inherit;background:#fafafa}
+.form textarea{height:170px}
+.agree{text-align:center;margin:26px 0 6px;font-size:14px}
+.send{display:block;margin:18px auto 0;background:var(--gold);color:#fff;border:0;border-radius:6px;font-size:18px;font-weight:700;padding:16px 100px;font-family:inherit;cursor:pointer}
+.mock{max-width:860px;margin:0 auto 20px;font-size:13px;background:#fff8e1;border:1px solid #e6cf8c;padding:10px 14px}
+@media(max-width:767px){
+ .hd .in{padding:0 14px;height:56px}.logo small{display:none}.logo b{font-size:22px}.hbtn a{padding:6px 10px;font-size:11px}
+ .hero .w{grid-template-columns:1fr;min-height:0;padding:26px 0 30px}.hero h1{font-size:23px}.pts{gap:12px}.pts b{font-size:17px}.pts b i{font-size:26px}
+ .collage{grid-template-rows:120px 120px;order:-1}
+ .ctab .row{grid-template-columns:1fr}
+ .wood h2{font-size:34px}.ribbon{font-size:13px}
+ .voice .q b{font-size:48px}.voice .q h3{font-size:21px}.voice .q h3 small{font-size:14px}
+ .vc{grid-template-columns:1fr}
+ .pt{grid-template-columns:1fr;padding:20px}
+ .perf .row{grid-template-columns:1fr 1fr}.perf img{height:150px}
+ .company th,.company td{display:block;width:100%;padding:10px 14px}
+ .form .box{padding:20px 16px}.form .r{grid-template-columns:1fr;gap:6px}.send{width:100%;padding:16px 0}
+}
